@@ -47,40 +47,32 @@
   <tr>
     <td align="center" valign="top" width="50%">
       <img src="https://api.iconify.design/lucide/cpu.svg?color=%2382A9D2&width=30" width="30" height="30" alt="" />
-      <h3><a href="https://github.com/Eneavryn/fogos-droidspaces">Aklazam</a></h3>
+      <h3><strong>[<a href="https://github.com/Eneavryn/fogos-droidspaces">Aklazam</a>]</strong></h3>
       <p><sub>ANDROID · LINUX KERNEL · DROIDSPACES</sub></p>
       <p>Android modification work for the Moto G34 5G. Its current component is a customized kernel with DroidSpaces support for container-friendly Linux environments and KernelSU-Next built in.</p>
-      <a href="https://github.com/Eneavryn/fogos-droidspaces"><img src="assets/buttons/open-repository.svg" width="160" height="24" alt="[OPEN REPOSITORY]" /></a>
     </td>
     <td align="center" valign="top" width="50%">
       <img src="https://api.iconify.design/lucide/palette.svg?color=%23AA8DCA&width=30" width="30" height="30" alt="" />
-      <h3><a href="https://github.com/Eneavryn/Hyprsthetics">Hyprsthetics</a></h3>
+      <h3><strong>[<a href="https://github.com/Eneavryn/Hyprsthetics">Hyprsthetics</a>]</strong></h3>
       <p><sub>HYPRLAND · PYTHON · DESKTOP THEMING</sub></p>
       <p>A personal theming tool that keeps Noctalia and the surrounding desktop experience visually coherent through one shared palette for colors, fonts, and icons.</p>
-      <a href="https://github.com/Eneavryn/Hyprsthetics"><img src="assets/buttons/open-repository.svg" width="160" height="24" alt="[OPEN REPOSITORY]" /></a>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="50%">
       <img src="https://api.iconify.design/lucide/satellite.svg?color=%238FB792&width=30" width="30" height="30" alt="" />
-      <h3><a href="https://github.com/Eneavryn/EcoScepter">EcoScepter</a></h3>
+      <h3><strong>[<a href="https://github.com/Eneavryn/EcoScepter">EcoScepter</a>]</strong></h3>
       <p><sub>EARTH ENGINE · SENTINEL-2 · PYTHON</sub></p>
       <p>A remote-sensing prototype for exploring vegetation and surface-water change over time with satellite imagery, spectral indices, and local raster analysis.</p>
-      <a href="https://github.com/Eneavryn/EcoScepter"><img src="assets/buttons/open-repository.svg" width="160" height="24" alt="[OPEN REPOSITORY]" /></a>
     </td>
     <td align="center" valign="top" width="50%">
       <img src="https://api.iconify.design/lucide/notebook-pen.svg?color=%23CB947C&width=30" width="30" height="30" alt="" />
-      <h3><a href="https://github.com/Eneavryn/corpus-labs">Tetricks</a></h3>
+      <h3><strong>[<a href="https://github.com/Eneavryn/corpus-labs">Tetricks</a>]</strong></h3>
       <p><sub>LINUX · TROUBLESHOOTING · DOCUMENTATION</sub></p>
       <p>A shareable technical knowledge base built around real problems: root causes, reproducible setups, and fixes that have actually been verified.</p>
-      <a href="https://github.com/Eneavryn/corpus-labs"><img src="assets/buttons/open-repository.svg" width="160" height="24" alt="[OPEN REPOSITORY]" /></a>
     </td>
   </tr>
 </table>
-
-<p align="center">
-  <a href="https://github.com/Eneavryn?tab=repositories"><img src="assets/buttons/browse-repositories.svg" width="220" height="24" alt="[BROWSE ALL REPOSITORIES]" /></a>
-</p>
 
 <br />
 
