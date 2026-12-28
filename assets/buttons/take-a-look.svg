@@ -1,3 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="182" height="25" viewBox="0 0 182 25">
-  <text x="2" y="18" fill="#729CC7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13" font-weight="700" letter-spacing="0.3">[TAKE A LOOK AROUND]</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="214" height="38" viewBox="0 0 214 38" role="img" aria-labelledby="title">
+  <title>TAKE A LOOK AROUND</title>
+  <rect x="0.6" y="0.6" width="212.8" height="36.8" rx="9" fill="#EAF1F8" stroke="#B9CDE1" stroke-width="1.2"/>
+  <g transform="translate(10 10)" fill="none" stroke="#6D91B9" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="9"/><path d="m15.8 8.2-2.5 5.1-5.1 2.5 2.5-5.1z"/>
+  </g>
+  <text x="38" y="23.7" fill="#405166" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, monospace" font-size="11.2" font-weight="700" letter-spacing="0.28">TAKE A LOOK AROUND</text>
+  <path d="m192 14 4 5-4 5" fill="none" stroke="#6D91B9" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
