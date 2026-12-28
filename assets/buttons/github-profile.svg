@@ -1,9 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="176" height="38" viewBox="0 0 176 38" role="img" aria-labelledby="title">
-  <title>GITHUB PROFILE</title>
-  <rect x="0.6" y="0.6" width="174.8" height="36.8" rx="9" fill="#F0EAF7" stroke="#D0C0E0" stroke-width="1.2"/>
-  <g transform="translate(10 10)" fill="none" stroke="#987BB8" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="12" cy="8" r="3.5"/><path d="M5 20c.9-3.1 3.3-4.8 7-4.8s6.1 1.7 7 4.8"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="153" height="24" viewBox="0 0 153 24" role="img" aria-labelledby="title">
+  <title>[GITHUB PROFILE]</title>
+  <g transform="translate(1 3)" fill="none" stroke="#839BB8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="8" r="3.5"/>
+    <path d="M5 20c.9-3.1 3.3-4.8 7-4.8s6.1 1.7 7 4.8"/>
   </g>
-  <text x="38" y="23.7" fill="#4B4058" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, monospace" font-size="11.2" font-weight="700" letter-spacing="0.28">GITHUB PROFILE</text>
-  <path d="m154 14 4 5-4 5" fill="none" stroke="#987BB8" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="26" y="16.7" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.2" font-weight="700" letter-spacing="0.2">
+    <tspan fill="#839BB8">[</tspan><tspan fill="#4A586B">GITHUB PROFILE</tspan><tspan fill="#839BB8">]</tspan>
+  </text>
 </svg>
