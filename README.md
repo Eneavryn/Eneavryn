@@ -111,38 +111,18 @@
   A selection of platforms, languages, and tools I have explored across my projects.
 </p>
 
-<table align="center" width="100%">
-  <tr>
-    <td align="center" width="14.285%">
-      <img src="assets/technologies/linux.svg" width="38" height="38" alt="Linux penguin mascot" />
-      <br /><sub>Linux</sub>
-    </td>
-    <td align="center" width="14.285%">
-      <img src="assets/technologies/android.svg" width="38" height="38" alt="Android robot mark" />
-      <br /><sub>Android</sub>
-    </td>
-    <td align="center" width="14.285%">
-      <img src="assets/technologies/python.svg" width="38" height="38" alt="Python paired-snake mark" />
-      <br /><sub>Python</sub>
-    </td>
-    <td align="center" width="14.285%">
-      <img src="assets/technologies/bash.svg" width="38" height="38" alt="GNU Bash emblem" />
-      <br /><sub>Bash</sub>
-    </td>
-    <td align="center" width="14.285%">
-      <img src="assets/technologies/javascript.svg" width="38" height="38" alt="JavaScript JS tile" />
-      <br /><sub>JavaScript</sub>
-    </td>
-    <td align="center" width="14.285%">
-      <img src="assets/technologies/git.svg" width="38" height="38" alt="Git branching mark" />
-      <br /><sub>Git</sub>
-    </td>
-    <td align="center" width="14.285%">
-      <img src="assets/technologies/docker.svg" width="38" height="38" alt="Docker whale mark" />
-      <br /><sub>Docker</sub>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <p>
+    <img src="https://api.iconify.design/lucide/monitor-cog.svg?color=%2382A9D2&width=38" width="38" height="38" alt="Linux" />&nbsp;&nbsp;&nbsp;
+    <img src="https://api.iconify.design/lucide/smartphone.svg?color=%23AA8DCA&width=38" width="38" height="38" alt="Android" />&nbsp;&nbsp;&nbsp;
+    <img src="https://api.iconify.design/lucide/file-code.svg?color=%238FB792&width=38" width="38" height="38" alt="Python" />&nbsp;&nbsp;&nbsp;
+    <img src="https://api.iconify.design/lucide/square-terminal.svg?color=%23CB947C&width=38" width="38" height="38" alt="Bash" />&nbsp;&nbsp;&nbsp;
+    <img src="https://api.iconify.design/lucide/braces.svg?color=%2382A9D2&width=38" width="38" height="38" alt="JavaScript" />&nbsp;&nbsp;&nbsp;
+    <img src="https://api.iconify.design/lucide/git-branch.svg?color=%23AA8DCA&width=38" width="38" height="38" alt="Git" />&nbsp;&nbsp;&nbsp;
+    <img src="https://api.iconify.design/lucide/container.svg?color=%238FB792&width=38" width="38" height="38" alt="Docker" />
+  </p>
+  <p><sub>Linux&nbsp;&nbsp;·&nbsp;&nbsp;Android&nbsp;&nbsp;·&nbsp;&nbsp;Python&nbsp;&nbsp;·&nbsp;&nbsp;Bash&nbsp;&nbsp;·&nbsp;&nbsp;JavaScript&nbsp;&nbsp;·&nbsp;&nbsp;Git&nbsp;&nbsp;·&nbsp;&nbsp;Docker</sub></p>
+</div>
 
 <br />
 
