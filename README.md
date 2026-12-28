@@ -1,3 +1,11 @@
+<div align="center">
+  <img src="assets/hero.gif" width="92%" alt="Pixel-art nightscape overlooking a distant city" />
+
+  <br />
+
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&pause=1400&color=A88AC8&center=true&vCenter=true&width=700&lines=Exploring+Android+internals;Crafting+coherent+Linux+desktops;Building+small%2C+useful+tools;Learning+from+geospatial+data" alt="Exploring Android internals, crafting coherent Linux desktops, building useful tools, and learning from geospatial data" />
+</div>
+
 <h2 id="about" align="center">
   <img src="https://api.iconify.design/lucide/user-round.svg?color=%23AA8DCA&width=24" width="24" height="24" alt="" />
   ABOUT
