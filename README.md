@@ -20,14 +20,6 @@
   </p>
 </div>
 
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Eneavryn&bg_color=F7F5F2&color=626F80&line=B49BD3&point=8FB792&area=true&hide_border=true" width="96%" alt="GitHub contribution activity graph in muted pastel colors" />
-  <sub>Public contribution activity · generated dynamically</sub>
-</div>
-
----
-
 <div align="center">
   <h3>Thanks for stopping by</h3>
   <p>Built around curiosity. Refined through tinkering.</p>
