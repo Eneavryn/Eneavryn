@@ -32,7 +32,7 @@ I value projects with a clear purpose, careful implementation, and documentation
 
 ## Selected work
 
-### [Aklazam](https://github.com/Eneavryn/fogos-droidspaces)
+<h3><img src="assets/icons/smartphone.svg" width="18" height="18" alt="" />&nbsp;&nbsp;<a href="https://github.com/Eneavryn/fogos-droidspaces">Aklazam</a></h3>
 
 An Android modification project for the Moto G34 5G. Its current component is a customized kernel with DroidSpaces support, bringing container-friendly Linux environments to a mobile device.
 
@@ -40,7 +40,7 @@ An Android modification project for the Moto G34 5G. Its current component is a 
 
 <br />
 
-### [Hyprsthetics](https://github.com/Eneavryn/Hyprsthetics)
+<h3><img src="assets/icons/monitor.svg" width="18" height="18" alt="" />&nbsp;&nbsp;<a href="https://github.com/Eneavryn/Hyprsthetics">Hyprsthetics</a></h3>
 
 A personal helper for a Hyprland setup. It keeps Noctalia, GTK, Qt, kitty, and zsh within one consistent visual language without taking over compositor behavior.
 
@@ -48,7 +48,7 @@ A personal helper for a Hyprland setup. It keeps Noctalia, GTK, Qt, kitty, and z
 
 <br />
 
-### [EcoScepter](https://github.com/Eneavryn/EcoScepter)
+<h3><img src="assets/icons/globe.svg" width="18" height="18" alt="" />&nbsp;&nbsp;<a href="https://github.com/Eneavryn/EcoScepter">EcoScepter</a></h3>
 
 A remote-sensing experiment for comparing vegetation and water patterns over time using Sentinel-2 imagery and spectral indices.
 
@@ -56,7 +56,7 @@ A remote-sensing experiment for comparing vegetation and water patterns over tim
 
 <br />
 
-### [Tetricks](https://github.com/Eneavryn/corpus-labs)
+<h3><img src="assets/icons/book-open.svg" width="18" height="18" alt="" />&nbsp;&nbsp;<a href="https://github.com/Eneavryn/corpus-labs">Tetricks</a></h3>
 
 A personal, shareable technical knowledge base for debugging notes, root causes, reproducible setups, and fixes that have been verified.
 
