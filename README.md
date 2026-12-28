@@ -113,7 +113,7 @@
 
 <div align="center">
   <p>
-    <img src="assets/technologies/linux.svg" width="38" height="38" alt="Linux penguin mascot" />&nbsp;&nbsp;&nbsp;
+    <img src="assets/technologies/archlinux.svg" width="38" height="38" alt="Arch Linux logo" />&nbsp;&nbsp;&nbsp;
     <img src="assets/technologies/android.svg" width="38" height="38" alt="Android robot mark" />&nbsp;&nbsp;&nbsp;
     <img src="assets/technologies/python.svg" width="38" height="38" alt="Python paired-snake mark" />&nbsp;&nbsp;&nbsp;
     <img src="assets/technologies/bash.svg" width="38" height="38" alt="GNU Bash emblem" />&nbsp;&nbsp;&nbsp;
