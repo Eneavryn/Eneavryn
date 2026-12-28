@@ -16,7 +16,7 @@
   <p>
     <a href="#about">About</a> &nbsp;·&nbsp;
     <a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
-    <a href="#technologies-explored">Toolbox</a> &nbsp;·&nbsp;
+    <a href="#technologies-explored">Technologies Explored</a> &nbsp;·&nbsp;
     <a href="#principles">Principles</a> &nbsp;·&nbsp;
     <a href="#activity">Activity</a>
   </p>
@@ -113,32 +113,32 @@
 
 <table align="center" width="100%">
   <tr>
-    <td align="center" width="14%">
-      <img src="https://api.iconify.design/lucide/monitor-cog.svg?color=%2395AFCB&width=34" width="34" height="34" alt="Linux desktop systems" />
+    <td align="center" width="14.285%">
+      <img src="assets/technologies/linux.svg" width="38" height="38" alt="Linux penguin mascot" />
       <br /><sub>Linux</sub>
     </td>
-    <td align="center" width="14%">
-      <img src="https://api.iconify.design/lucide/smartphone.svg?color=%238DAD9A&width=34" width="34" height="34" alt="Android mobile platform" />
+    <td align="center" width="14.285%">
+      <img src="assets/technologies/android.svg" width="38" height="38" alt="Android robot mark" />
       <br /><sub>Android</sub>
     </td>
-    <td align="center" width="14%">
-      <img src="https://api.iconify.design/lucide/file-code.svg?color=%23A78DBF&width=34" width="34" height="34" alt="Python programming" />
+    <td align="center" width="14.285%">
+      <img src="assets/technologies/python.svg" width="38" height="38" alt="Python paired-snake mark" />
       <br /><sub>Python</sub>
     </td>
-    <td align="center" width="14%">
-      <img src="https://api.iconify.design/lucide/square-terminal.svg?color=%23BDA99A&width=34" width="34" height="34" alt="Bash shell" />
+    <td align="center" width="14.285%">
+      <img src="assets/technologies/bash.svg" width="38" height="38" alt="GNU Bash emblem" />
       <br /><sub>Bash</sub>
     </td>
-    <td align="center" width="14%">
-      <img src="https://api.iconify.design/lucide/braces.svg?color=%23C0AD83&width=34" width="34" height="34" alt="JavaScript programming" />
+    <td align="center" width="14.285%">
+      <img src="assets/technologies/javascript.svg" width="38" height="38" alt="JavaScript JS tile" />
       <br /><sub>JavaScript</sub>
     </td>
-    <td align="center" width="14%">
-      <img src="https://api.iconify.design/lucide/git-branch.svg?color=%23C69F9F&width=34" width="34" height="34" alt="Git version control" />
+    <td align="center" width="14.285%">
+      <img src="assets/technologies/git.svg" width="38" height="38" alt="Git branching mark" />
       <br /><sub>Git</sub>
     </td>
-    <td align="center" width="14%">
-      <img src="https://api.iconify.design/lucide/container.svg?color=%2399B5C8&width=34" width="34" height="34" alt="Docker containers" />
+    <td align="center" width="14.285%">
+      <img src="assets/technologies/docker.svg" width="38" height="38" alt="Docker whale mark" />
       <br /><sub>Docker</sub>
     </td>
   </tr>
