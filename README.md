@@ -48,13 +48,11 @@
     <td align="center" valign="top" width="50%">
       <img src="https://api.iconify.design/lucide/cpu.svg?color=%2382A9D2&width=30" width="30" height="30" alt="" />
       <h3><a href="https://github.com/Eneavryn/fogos-droidspaces"><img src="assets/project-titles/aklazam.svg" width="116" height="34" alt="[Aklazam]" /></a></h3>
-      <p><sub>ANDROID · LINUX KERNEL · DROIDSPACES</sub></p>
       <p>Android modification work for the Moto G34 5G. Its current component is a customized kernel with DroidSpaces support for container-friendly Linux environments and KernelSU-Next built in.</p>
     </td>
     <td align="center" valign="top" width="50%">
       <img src="https://api.iconify.design/lucide/palette.svg?color=%23AA8DCA&width=30" width="30" height="30" alt="" />
       <h3><a href="https://github.com/Eneavryn/Hyprsthetics"><img src="assets/project-titles/hyprsthetics.svg" width="174" height="34" alt="[Hyprsthetics]" /></a></h3>
-      <p><sub>HYPRLAND · PYTHON · DESKTOP THEMING</sub></p>
       <p>A personal theming tool that keeps Noctalia and the surrounding desktop experience visually coherent through one shared palette for colors, fonts, and icons.</p>
     </td>
   </tr>
@@ -62,13 +60,11 @@
     <td align="center" valign="top" width="50%">
       <img src="https://api.iconify.design/lucide/satellite.svg?color=%238FB792&width=30" width="30" height="30" alt="" />
       <h3><a href="https://github.com/Eneavryn/EcoScepter"><img src="assets/project-titles/ecoscepter.svg" width="150" height="34" alt="[EcoScepter]" /></a></h3>
-      <p><sub>EARTH ENGINE · SENTINEL-2 · PYTHON</sub></p>
       <p>A remote-sensing prototype for exploring vegetation and surface-water change over time with satellite imagery, spectral indices, and local raster analysis.</p>
     </td>
     <td align="center" valign="top" width="50%">
       <img src="https://api.iconify.design/lucide/notebook-pen.svg?color=%23CB947C&width=30" width="30" height="30" alt="" />
       <h3><a href="https://github.com/Eneavryn/corpus-labs"><img src="assets/project-titles/tetricks.svg" width="128" height="34" alt="[Tetricks]" /></a></h3>
-      <p><sub>LINUX · TROUBLESHOOTING · DOCUMENTATION</sub></p>
       <p>A shareable technical knowledge base built around real problems: root causes, reproducible setups, and fixes that have actually been verified.</p>
     </td>
   </tr>
