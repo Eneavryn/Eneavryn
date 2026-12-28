@@ -94,32 +94,32 @@
 </div>
 <br />
 
-<h2 id="principles" align="center">
-  <img src="https://api.iconify.design/lucide/compass.svg?color=%23CB947C&width=24" width="24" height="24" alt="" />
-  HOW I LIKE TO BUILD
+<h2 id="what-i-like-to-do" align="center">
+  <img src="https://api.iconify.design/lucide/cpu.svg?color=%2382A9D2&width=24" width="24" height="24" alt="" />
+  WHAT I LIKE TO DO
 </h2>
 
 <table align="center" width="100%">
   <tr>
     <td align="center" width="25%" valign="top">
-      <img src="https://api.iconify.design/lucide/search.svg?color=%2382A9D2&width=26" width="26" height="26" alt="" />
-      <h3>Understand</h3>
-      <p>Trace how components interact before treating symptoms in isolation.</p>
+      <img src="https://api.iconify.design/lucide/cpu.svg?color=%2382A9D2&width=26" width="26" height="26" alt="" />
+      <h3>Explore Technology</h3>
+      <p>I enjoy understanding how technology works — from operating systems and software to the tools, systems, and ideas that connect them.</p>
     </td>
     <td align="center" width="25%" valign="top">
-      <img src="https://api.iconify.design/lucide/compass.svg?color=%23AA8DCA&width=26" width="26" height="26" alt="" />
-      <h3>Define</h3>
-      <p>Give each tool a clear scope and avoid surprising changes elsewhere.</p>
+      <img src="https://api.iconify.design/lucide/workflow.svg?color=%23AA8DCA&width=26" width="26" height="26" alt="" />
+      <h3>Build Software &amp; Workflows</h3>
+      <p>I like turning ideas into functional software, practical tools, and streamlined workflows that solve problems and make everyday tasks easier.</p>
     </td>
     <td align="center" width="25%" valign="top">
-      <img src="https://api.iconify.design/lucide/wrench.svg?color=%238FB792&width=26" width="26" height="26" alt="" />
-      <h3>Refine</h3>
-      <p>Prefer practical improvements grounded in real use and testing.</p>
+      <img src="https://api.iconify.design/lucide/pen-tool.svg?color=%238FB792&width=26" width="26" height="26" alt="" />
+      <h3>Visual &amp; Brand Design</h3>
+      <p>I enjoy creating custom logos and visual identities, exploring color, shape, and typography to give projects a distinct character.</p>
     </td>
     <td align="center" width="25%" valign="top">
-      <img src="https://api.iconify.design/lucide/book-open.svg?color=%23CB947C&width=26" width="26" height="26" alt="" />
-      <h3>Record</h3>
-      <p>Turn useful discoveries into reproducible notes and verified fixes.</p>
+      <img src="https://api.iconify.design/lucide/panels-top-left.svg?color=%23CB947C&width=26" width="26" height="26" alt="" />
+      <h3>UI/UX &amp; Customization</h3>
+      <p>I like shaping user experiences and interfaces, experimenting with layouts, themes, and desktop ricing to balance usability with visual personality.</p>
     </td>
   </tr>
 </table>
