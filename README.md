@@ -121,7 +121,6 @@
     <img src="assets/technologies/git.svg" width="38" height="38" alt="Git branching mark" />&nbsp;&nbsp;&nbsp;
     <img src="assets/technologies/docker.svg" width="38" height="38" alt="Docker whale mark" />
   </p>
-  <p><sub>Linux&nbsp;&nbsp;·&nbsp;&nbsp;Android&nbsp;&nbsp;·&nbsp;&nbsp;Python&nbsp;&nbsp;·&nbsp;&nbsp;Bash&nbsp;&nbsp;·&nbsp;&nbsp;JavaScript&nbsp;&nbsp;·&nbsp;&nbsp;Git&nbsp;&nbsp;·&nbsp;&nbsp;Docker</sub></p>
 </div>
 <br />
 
