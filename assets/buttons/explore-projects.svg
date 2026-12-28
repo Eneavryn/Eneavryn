@@ -1,8 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="168" height="24" viewBox="0 0 168 24" role="img" aria-labelledby="title">
   <title>[EXPLORE PROJECTS]</title>
   <g transform="translate(1 3)" fill="none" stroke="#839BB8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M3 6.5A2.5 2.5 0 0 1 5.5 4H10l2 2h6.5A2.5 2.5 0 0 1 21 8.5v9a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17.5z"/>
-    <path d="m9 11 2 2-2 2m4 0h3"/>
+    <path d="M10 10.5 8 13l2 2.5"/>
+    <path d="m14 10.5 2 2.5-2 2.5"/>
+    <path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2z"/>
   </g>
   <text x="26" y="16.7" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.2" font-weight="700" letter-spacing="0.2">
     <tspan fill="#839BB8">[</tspan><tspan fill="#4A586B">EXPLORE PROJECTS</tspan><tspan fill="#839BB8">]</tspan>
