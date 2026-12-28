@@ -8,9 +8,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&pause=1400&color=9A83B5&center=true&vCenter=true&width=700&lines=Exploring+Android+internals;Crafting+coherent+Linux+desktops;Building+small%2C+useful+tools;Learning+from+geospatial+data" alt="Exploring Android internals, crafting Linux desktops, building useful tools, and learning from geospatial data" />
 
   <p>
-    <a href="https://github.com/Eneavryn?tab=repositories"><strong>[EXPLORE PROJECTS]</strong></a>
+    <a href="https://github.com/Eneavryn?tab=repositories"><img src="https://api.iconify.design/lucide/folder-git-2.svg?color=%2395AFCB&width=17" width="17" height="17" alt="" /><img src="assets/buttons/explore-projects.svg" width="166" height="25" alt="[EXPLORE PROJECTS]" /></a>
     &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="https://github.com/Eneavryn"><strong>[GITHUB PROFILE]</strong></a>
+    <a href="https://github.com/Eneavryn"><img src="https://api.iconify.design/lucide/github.svg?color=%23A78DBF&width=17" width="17" height="17" alt="" /><img src="assets/buttons/github-profile.svg" width="140" height="25" alt="[GITHUB PROFILE]" /></a>
   </p>
 
   <p>
@@ -68,14 +68,14 @@
       <h3><a href="https://github.com/Eneavryn/fogos-droidspaces">Aklazam</a></h3>
       <p><sub>ANDROID · LINUX KERNEL · DROIDSPACES</sub></p>
       <p>Android modification work for the Moto G34 5G. Its current component is a customized kernel with DroidSpaces support for container-friendly Linux environments and KernelSU-Next built in.</p>
-      <a href="https://github.com/Eneavryn/fogos-droidspaces"><strong>[OPEN REPOSITORY]</strong></a>
+      <a href="https://github.com/Eneavryn/fogos-droidspaces"><img src="https://api.iconify.design/lucide/external-link.svg?color=%2395AFCB&width=16" width="16" height="16" alt="" /><img src="assets/buttons/open-repository.svg" width="165" height="25" alt="[OPEN REPOSITORY]" /></a>
     </td>
     <td align="center" valign="top" width="50%">
       <img src="https://api.iconify.design/lucide/palette.svg?color=%23A78DBF&width=30" width="30" height="30" alt="" />
       <h3><a href="https://github.com/Eneavryn/Hyprsthetics">Hyprsthetics</a></h3>
       <p><sub>HYPRLAND · PYTHON · DESKTOP THEMING</sub></p>
       <p>A personal theming tool that keeps Noctalia and the surrounding desktop experience visually coherent through one shared palette for colors, fonts, and icons.</p>
-      <a href="https://github.com/Eneavryn/Hyprsthetics"><strong>[OPEN REPOSITORY]</strong></a>
+      <a href="https://github.com/Eneavryn/Hyprsthetics"><img src="https://api.iconify.design/lucide/external-link.svg?color=%23A78DBF&width=16" width="16" height="16" alt="" /><img src="assets/buttons/open-repository.svg" width="165" height="25" alt="[OPEN REPOSITORY]" /></a>
     </td>
   </tr>
   <tr>
@@ -84,20 +84,20 @@
       <h3><a href="https://github.com/Eneavryn/EcoScepter">EcoScepter</a></h3>
       <p><sub>EARTH ENGINE · SENTINEL-2 · PYTHON</sub></p>
       <p>A remote-sensing prototype for exploring vegetation and surface-water change over time with satellite imagery, spectral indices, and local raster analysis.</p>
-      <a href="https://github.com/Eneavryn/EcoScepter"><strong>[OPEN REPOSITORY]</strong></a>
+      <a href="https://github.com/Eneavryn/EcoScepter"><img src="https://api.iconify.design/lucide/external-link.svg?color=%238DAD9A&width=16" width="16" height="16" alt="" /><img src="assets/buttons/open-repository.svg" width="165" height="25" alt="[OPEN REPOSITORY]" /></a>
     </td>
     <td align="center" valign="top" width="50%">
       <img src="https://api.iconify.design/lucide/notebook-pen.svg?color=%23BDA99A&width=30" width="30" height="30" alt="" />
       <h3><a href="https://github.com/Eneavryn/corpus-labs">Tetricks</a></h3>
       <p><sub>LINUX · TROUBLESHOOTING · DOCUMENTATION</sub></p>
       <p>A shareable technical knowledge base built around real problems: root causes, reproducible setups, and fixes that have actually been verified.</p>
-      <a href="https://github.com/Eneavryn/corpus-labs"><strong>[OPEN REPOSITORY]</strong></a>
+      <a href="https://github.com/Eneavryn/corpus-labs"><img src="https://api.iconify.design/lucide/external-link.svg?color=%23BDA99A&width=16" width="16" height="16" alt="" /><img src="assets/buttons/open-repository.svg" width="165" height="25" alt="[OPEN REPOSITORY]" /></a>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <a href="https://github.com/Eneavryn?tab=repositories"><strong>[BROWSE ALL REPOSITORIES]</strong></a>
+  <a href="https://github.com/Eneavryn?tab=repositories"><img src="https://api.iconify.design/lucide/folder-open.svg?color=%23A78DBF&width=17" width="17" height="17" alt="" /><img src="assets/buttons/browse-repositories.svg" width="216" height="25" alt="[BROWSE ALL REPOSITORIES]" /></a>
 </p>
 
 <br />
@@ -193,7 +193,7 @@
 <div align="center">
   <h3>Thanks for stopping by</h3>
   <p>Built around curiosity. Refined through tinkering.</p>
-  <p><a href="https://github.com/Eneavryn?tab=repositories"><strong>[TAKE A LOOK AROUND]</strong></a></p>
+  <p><a href="https://github.com/Eneavryn?tab=repositories"><img src="https://api.iconify.design/lucide/arrow-up-right.svg?color=%2395AFCB&width=17" width="17" height="17" alt="" /><img src="assets/buttons/take-a-look.svg" width="182" height="25" alt="[TAKE A LOOK AROUND]" /></a></p>
   <p><sub>Linux on the screen. Curiosity underneath.</sub></p>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:B8D4C6,50:D3BFE4,100:B9CBE2&height=130&section=footer&text=ENEAVRYN&font=JetBrains+Mono&fontSize=28&fontColor=394354&fontAlignY=68&animation=fadeIn" width="100%" alt="Pastel wave footer with ENEAVRYN in a JetBrains Mono style" />
 </div>
