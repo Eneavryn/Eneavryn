@@ -16,7 +16,7 @@
   <p>
     <a href="#about">About</a> &nbsp;·&nbsp;
     <a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
-    <a href="#toolbox">Toolbox</a> &nbsp;·&nbsp;
+    <a href="#technologies-explored">Toolbox</a> &nbsp;·&nbsp;
     <a href="#principles">Principles</a> &nbsp;·&nbsp;
     <a href="#activity">Activity</a>
   </p>
@@ -102,43 +102,43 @@
 
 <br />
 
-<h2 id="toolbox" align="center">
-  <img src="https://api.iconify.design/lucide/terminal.svg?color=%238DAD9A&width=24" width="24" height="24" alt="" />
-  TOOLBOX
+<h2 id="technologies-explored" align="center">
+  <img src="https://api.iconify.design/lucide/blocks.svg?color=%23A78DBF&width=24" width="24" height="24" alt="" />
+  TECHNOLOGIES EXPLORED
 </h2>
 
 <p align="center">
-  Core tools I reach for across systems work, automation, and project development.
+  A selection of platforms, languages, and tools I have explored across my projects.
 </p>
 
 <table align="center" width="100%">
   <tr>
     <td align="center" width="14%">
-      <img src="https://api.iconify.design/lucide/monitor.svg?color=%2395AFCB&width=34" width="34" height="34" alt="Linux and desktop systems" />
+      <img src="https://api.iconify.design/lucide/monitor-cog.svg?color=%2395AFCB&width=34" width="34" height="34" alt="Linux desktop systems" />
       <br /><sub>Linux</sub>
     </td>
     <td align="center" width="14%">
-      <img src="https://api.iconify.design/lucide/smartphone.svg?color=%238DAD9A&width=34" width="34" height="34" alt="Mobile systems" />
+      <img src="https://api.iconify.design/lucide/smartphone.svg?color=%238DAD9A&width=34" width="34" height="34" alt="Android mobile platform" />
       <br /><sub>Android</sub>
     </td>
     <td align="center" width="14%">
-      <img src="https://api.iconify.design/lucide/code-2.svg?color=%23A78DBF&width=34" width="34" height="34" alt="Programming" />
+      <img src="https://api.iconify.design/lucide/file-code.svg?color=%23A78DBF&width=34" width="34" height="34" alt="Python programming" />
       <br /><sub>Python</sub>
     </td>
     <td align="center" width="14%">
-      <img src="https://api.iconify.design/lucide/terminal-square.svg?color=%23BDA99A&width=34" width="34" height="34" alt="Shell" />
+      <img src="https://api.iconify.design/lucide/square-terminal.svg?color=%23BDA99A&width=34" width="34" height="34" alt="Bash shell" />
       <br /><sub>Bash</sub>
     </td>
     <td align="center" width="14%">
-      <img src="https://api.iconify.design/lucide/braces.svg?color=%23C0AD83&width=34" width="34" height="34" alt="JavaScript and web code" />
+      <img src="https://api.iconify.design/lucide/braces.svg?color=%23C0AD83&width=34" width="34" height="34" alt="JavaScript programming" />
       <br /><sub>JavaScript</sub>
     </td>
     <td align="center" width="14%">
-      <img src="https://api.iconify.design/lucide/git-branch.svg?color=%23C69F9F&width=34" width="34" height="34" alt="Version control" />
+      <img src="https://api.iconify.design/lucide/git-branch.svg?color=%23C69F9F&width=34" width="34" height="34" alt="Git version control" />
       <br /><sub>Git</sub>
     </td>
     <td align="center" width="14%">
-      <img src="https://api.iconify.design/lucide/container.svg?color=%2399B5C8&width=34" width="34" height="34" alt="Containers" />
+      <img src="https://api.iconify.design/lucide/container.svg?color=%2399B5C8&width=34" width="34" height="34" alt="Docker containers" />
       <br /><sub>Docker</sub>
     </td>
   </tr>
