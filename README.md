@@ -1,65 +1,69 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Eneavryn — Systems, Linux, Android and Geospatial" width="100%" />
+  <img src="assets/hero.gif" alt="Pixel-art nightscape overlooking a distant city" width="100%" />
+</p>
+
+<h1 align="center">Eneavryn</h1>
+
+<p align="center">
+  <strong>Systems, tooling &amp; experiments.</strong><br />
+  <sub>Linux · Android · Desktop customization · Geospatial</sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Eneavryn">GitHub profile</a>
+  <a href="https://github.com/Eneavryn?tab=repositories">Explore my repositories</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/Eneavryn?tab=repositories">All repositories</a>
+  <a href="https://github.com/Eneavryn/Hyprsthetics">Desktop setup</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Eneavryn/fogos-droidspaces">Android work</a>
 </p>
 
-## About
+---
 
-I build practical projects across **Linux systems, Android internals, desktop customization, and geospatial analysis**. I’m interested in tools that are useful, reproducible, and thoughtfully integrated — from low-level system work to small utilities that make a workflow better.
+## A little about what I build
 
-## Featured work
+I gravitate towards projects that make computers feel more personal and capable — custom Linux environments, Android internals, and focused tools built to solve specific problems. I also like exploring beyond systems work, especially when there is an interesting technical idea to investigate.
+
+## Selected projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Eneavryn/fogos-droidspaces">Aklazam · Android systems</a></h3>
-      <p>A custom Android kernel and DroidSpaces project for the Moto G34 5G, exploring container-style Linux environments, Docker/Podman workflows, and KernelSU-Next.</p>
-      <p><sub>Android · Linux kernel · Shell · Containers</sub></p>
+      <h3>📱 <a href="https://github.com/Eneavryn/fogos-droidspaces">Aklazam</a></h3>
+      <p>Android kernel and DroidSpaces work for the Moto G34 5G, exploring container-friendly Linux environments and mobile system capabilities.</p>
+      <sub>Android · Linux kernel · KernelSU-Next · Docker / Podman</sub>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Eneavryn/Hyprsthetics">Hyprsthetics · Desktop tooling</a></h3>
-      <p>A helper for keeping a coherent color palette across a Hyprland desktop — including Noctalia, GTK, Qt, kitty, and zsh — with CLI and GUI controls.</p>
-      <p><sub>Python · Linux · Hyprland · GTK · Qt</sub></p>
+      <h3>🖥️ <a href="https://github.com/Eneavryn/Hyprsthetics">Hyprsthetics</a></h3>
+      <p>A personal toolkit for keeping a consistent look across a Hyprland desktop, from Noctalia and GTK to Qt, kitty, and zsh.</p>
+      <sub>Python · Hyprland · GTK · Qt · Shell</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Eneavryn/EcoScepter">EcoScepter · Remote sensing</a></h3>
-      <p>A geospatial prototype that uses Sentinel-2 imagery to compare vegetation and water patterns over time with NDVI, MNDWI, and change analysis.</p>
-      <p><sub>Google Earth Engine · Python · Streamlit · Rasterio</sub></p>
+      <h3>🌍 <a href="https://github.com/Eneavryn/EcoScepter">EcoScepter</a></h3>
+      <p>A remote-sensing prototype that compares vegetation and water patterns across time using Sentinel-2 imagery and spectral indices.</p>
+      <sub>Google Earth Engine · Python · Streamlit · Rasterio</sub>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Eneavryn/corpus-labs">Tetricks · Technical knowledge base</a></h3>
-      <p>A personal, shareable collection of debugged problems, root causes, configuration decisions, reproducible setups, and verified fixes.</p>
-      <p><sub>Documentation · Troubleshooting · Linux</sub></p>
+      <h3>📚 <a href="https://github.com/Eneavryn/corpus-labs">Tetricks</a></h3>
+      <p>A personal, shareable technical knowledge base for reproducible setups, debugging notes, root causes, and verified fixes.</p>
+      <sub>Documentation · Troubleshooting · Linux</sub>
     </td>
   </tr>
 </table>
 
-## What I work with
+## Tools I reach for
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Shell" />
-  <img src="https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white" alt="Lua" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111111" alt="Linux" />
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=111111" alt="Android" />
-  <img src="https://img.shields.io/badge/Hyprland-58E1C1?style=flat-square&logo=hyprland&logoColor=111111" alt="Hyprland" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,python,bash,lua,javascript,android,git&theme=dark" alt="Linux, Python, Bash, Lua, JavaScript, Android and Git" />
 </p>
 
-## Current focus
+## Currently exploring
 
-Building out **Aklazam / DroidSpaces** and refining Linux tooling, while keeping useful experiments documented along the way.
+Building out **Aklazam / DroidSpaces** and continuing to refine the Linux desktop tooling around my own workflow.
 
 ---
 
 <p align="center">
-  <sub>Thanks for stopping by. Browse the repositories to see what I'm building.</sub>
+  <sub>Built around curiosity. Kept for the things worth sharing.</sub>
 </p>
